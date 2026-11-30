@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CI/CD Assignment - Roll No 125</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+    button { margin: 6px 0; padding: 6px 12px; }
+    #message, #output { color: #0a6; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1 id="heading">Maham Maryam</h1>
+  <p id="roll">Roll Number:FA23-BSE-125</p>
+
+  <h2>Button Test</h2>
+  <button id="msg-btn" onclick="showMessage()">Click Me</button>
+  <p id="message"></p>
+
+  <h2>Text Box Test</h2>
+  <input type="text" id="text-input" placeholder="Enter some text">
+  <button id="submit-btn" onclick="showText()">Submit</button>
+  <p id="output"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "Button clicked successfully!";
+    }
+    function showText() {
+      var value = document.getElementById("text-input").value;
+      document.getElementById("output").textContent = "You entered: " + value;
+    }
+  </script>
+</body>
+</html>
